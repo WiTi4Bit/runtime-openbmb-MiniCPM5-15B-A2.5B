@@ -3,7 +3,7 @@
 A pure C, CPU-only inference runtime (`qnm_chat` v3.0-qnm) for running **MiniCPM5-15B-A2.5B-qnm** in the standalone `.qnm` (QNM1 v3) format—with zero GPU, CUDA, or external library dependencies.
 
 The model checkpoint is available on Hugging Face:
-- **Model Repository**: [https://huggingface.co/WiTi4Bit/MiniCPM5-15B-A2.5B-qnm](https://www.google.com/search?q=https%3A%2F%2Fhuggingface.co%2FWiTi4Bit%2FMiniCPM5-15B-A2.5B-qnm)
+- **Model Repository**: [https://huggingface.co/WiTi4Bit/MiniCPM5-15B-A2.5B-qnm](https://huggingface.co/WiTi4Bit/MiniCPM5-15B-A2.5B-qnm)
 
 ## Features
 
@@ -15,7 +15,7 @@ The model checkpoint is available on Hugging Face:
 
 ## 1. Download the Model
 
-Download `model.qnm` from Hugging Face ([WiTi4Bit/MiniCPM5-15B-A2.5B-qnm](https://www.google.com/search?q=https%3A%2F%2Fhuggingface.co%2FWiTi4Bit%2FMiniCPM5-15B-A2.5B-qnm)) using one of the methods below.
+Download `model.qnm` from Hugging Face ([WiTi4Bit/MiniCPM5-15B-A2.5B-qnm](https://huggingface.co/WiTi4Bit/MiniCPM5-15B-A2.5B-qnm) using one of the methods below.
 
 ### Option A: Using Hugging Face CLI
 
